@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+.venv_*/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# TensorBoard logs
+logs/
+
+# Secrets
+.env
+*logs/
+*.log
+*Zone.Identifier
